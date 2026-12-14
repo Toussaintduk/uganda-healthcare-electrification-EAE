@@ -183,4 +183,4 @@ For additional provenance and assumptions, see the notebook's sources section. T
 
 ## 10. Data and licensing
 
-Confirm the source datasets' redistribution terms and course-material permissions before making the repository public. No software or data license has been specified in the supplied materials.
+Energy Access Explorer is verified Digital Public Good (DPG) 
