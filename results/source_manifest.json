@@ -1,0 +1,15 @@
+{
+  "Uganda_Health_Facilities_Converted .csv": {
+    "sha256": "70a033068d8aeacc2ce794e4416b2732f7aaf0d155db050c7aec692115d65b63",
+    "bytes": 1354771
+  },
+  "202611091344-eae-energy-access-potential-high-priority-areas.csv": {
+    "sha256": "73412d60b2d11953780c36d68a9b7ca956d3a959c4c2dd4e16e9932d92b0a31b",
+    "bytes": 32447885
+  },
+  "runtime": {
+    "python": "3.14.6",
+    "numpy": "2.4.6",
+    "pandas": "3.0.3"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "facility_rows": 4938,
+  "eae_cells": 243316,
+  "unmatched_facilities": 3,
+  "district_name_mismatches": 734,
+  "missing_population_cells": 7,
+  "unscored_cells": 93993,
+  "duplicate_facility_coordinates": 7
+}
